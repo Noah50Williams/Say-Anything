@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root{font-family:'DM Sans',sans-serif;color:#f9fafb;background:#0b1020;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}body{margin:0;min-width:320px;min-height:100vh;background:radial-gradient(ellipse at top,#202b50 0%,#0b1020 55%)}button,input,textarea{font:inherit}
+.shell{width:min(100% - 32px,480px);margin:0 auto;padding:48px 0 32px;min-height:100vh;display:flex;flex-direction:column;align-items:stretch}
+.brand-mark{width:64px;height:64px;border-radius:20px;background:#f7c948;color:#111827;display:grid;place-items:center;font:700 25px 'Space Grotesk';margin:0 auto 24px;transform:rotate(-5deg)}
+.eyebrow{font-size:11px;letter-spacing:2px;font-weight:800;color:#a8b3d1;margin:0 0 8px;text-align:center}
+h1{font:700 clamp(38px,11vw,54px)/1.03 'Space Grotesk';text-align:center;margin:0;color:#fff;letter-spacing:-2px}h1 span{color:#f7c948}
+.subhead{text-align:center;color:#b7c0d7;margin:16px 0 30px}
+.panel{background:#fff;color:#151a2b;border-radius:24px;padding:24px;box-shadow:0 20px 60px #0005}
+label{display:block;font-size:13px;font-weight:700;margin-bottom:8px}
+input,textarea{width:100%;border:1px solid #d9deea;border-radius:12px;padding:14px 15px;font-size:16px;color:#111827;background:#f8f9fc;outline:none;margin-bottom:12px}
+input:focus,textarea:focus{border-color:#667eea;box-shadow:0 0 0 3px #667eea22}
+textarea{min-height:105px;resize:vertical}
+button{border:0;border-radius:13px;padding:14px 16px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px;width:100%;transition:transform .12s,opacity .12s}
+button:active{transform:scale(.985)}button:disabled{opacity:.45;cursor:not-allowed}
+.primary{background:#18213b;color:white;margin-top:10px}.primary:hover{background:#26365f}
+.secondary{background:#eef1f8;color:#202943}.or{text-align:center;color:#9099ad;font-size:10px;font-weight:800;letter-spacing:1.5px;margin:22px 0 14px}
+.code-input{text-align:center;font:700 21px 'Space Grotesk';letter-spacing:7px}.footnote{text-align:center;color:#8792b0;font-size:12px;margin:22px 0 0}.notice,.error{padding:12px;border-radius:12px;background:#3b2e1c;color:#ffdc8b;font-size:13px;text-align:center}.error{background:#3d2029;color:#ffb8c3}
+.game-shell{padding-top:24px}.topbar{display:flex;align-items:center;justify-content:space-between;color:#fff;margin-bottom:30px}.topbar strong{font:700 22px 'Space Grotesk';letter-spacing:4px}.topbar .eyebrow{text-align:left;margin:0}.icon-button{width:42px;height:42px;padding:0;background:#ffffff16;color:#fff}
+.round-label{text-align:center;color:#f7c948;font-size:11px;font-weight:800;letter-spacing:2px;margin-bottom:12px}.game-title{font-size:30px;letter-spacing:-1px;margin-bottom:24px;overflow-wrap:anywhere}
+.section-heading{display:flex;align-items:center;gap:8px;font-weight:800;margin-bottom:14px}.player-row{display:flex;align-items:center;justify-content:space-between;padding:12px 2px;border-bottom:1px solid #e9ecf3;font-size:14px}.player-row:last-of-type{border-bottom:0}.muted{color:#737d93;font-size:13px;line-height:1.5}
+.choice,.answer-card{display:block;text-align:left;background:#f3f5fa;color:#1b2337;margin:10px 0;border:2px solid transparent;line-height:1.4}
+.choice.selected,.answer-card.selected{border-color:#e6b52d;background:#fff8df}.answer-card{padding:15px}.answer-card small{display:block;color:#777f92;font-size:9px;font-weight:800;letter-spacing:1px;margin-top:8px}
+.token-count{text-align:center;font-weight:800;color:#b27b00;background:#fff4d2;border-radius:10px;padding:9px}
+.winner{text-align:center;background:#fff7dc;border-radius:16px;padding:20px;margin-bottom:22px;color:#1d2435}.winner svg{color:#d79c11}.winner .eyebrow{color:#9a7418}.winner h2{font:700 23px 'Space Grotesk';margin:8px 0}.winner p:last-child{font-size:12px;color:#687087}
+@media(max-width:380px){.shell{width:min(100% - 22px,480px);padding-top:30px}.panel{padding:19px}.game-title{font-size:26px}}
